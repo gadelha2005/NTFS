@@ -23,7 +23,7 @@ public class Journal {
     }
 
     public void exibirRegistros() {
-        System.out.println("\nNTFS Journal ($UsnJrnl / $LogFile)");
+        System.out.println("\nNTFS Journal");
         if (registros.isEmpty()) {
             System.out.println("(nenhuma operação registrada)");
         } else {

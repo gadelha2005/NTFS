@@ -69,7 +69,7 @@ public class SistemaArquivosNTFS {
 
     public void ler(String caminho) {
         EntradaMFT entrada = obterEntrada(caminho);
-        System.out.println("  ── Conteúdo de \"" + caminho + "\" ──");
+        System.out.println("Conteúdo de: \"" + caminho);
         String conteudo = entrada.ler();
         System.out.println(conteudo.isEmpty() ? "  (arquivo vazio)" : "  " + conteudo);
     }
@@ -113,7 +113,7 @@ public class SistemaArquivosNTFS {
         } catch (IOException e) {
             throw new RuntimeException("Falha ao mover no disco: " + caminhoOrigem + " -> " + novoCaminho, e);
         }
-        journal.registrar("MOVER", caminhoOrigem + " → " + novoCaminho);
+        journal.registrar("MOVER", caminhoOrigem + " -> " + novoCaminho);
         System.out.println("Movido para: " + novoCaminho);
     }
 

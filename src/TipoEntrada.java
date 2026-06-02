@@ -1,0 +1,1 @@
+public enum TipoEntrada { ARQUIVO, DIRETORIO }
